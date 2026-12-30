@@ -217,3 +217,15 @@ msgstr "Atribut"
 msgctxt "view:stock.lot.attribute:"
 msgid "Attributes"
 msgstr "Atributs"
+
+msgctxt "model:stock.lot.attribute,string:"
+msgid "Stock Lot Attribute"
+msgstr "Atribut del lot"
+
+msgctxt "model:stock.lot.attribute-stock.lot.attribute-set,string:"
+msgid "Stock Lot Attribute - Stock Lot Attribute - Set"
+msgstr "Atribut del lot - Conjunt d'atributs"
+
+msgctxt "model:stock.lot.attribute.set,string:"
+msgid "Stock Lot Attribute Set"
+msgstr "Conjunt d'atributs del lot"
